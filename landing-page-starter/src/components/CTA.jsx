@@ -16,7 +16,11 @@ export default function CTA() {
 					<a href="#" className="cta__button cta__button--primary">
 						Start Your Project
 					</a>
-					<a href="#" className="cta__button cta__button--secondary">
+					<a
+						href="https://www.estefaniayepiz.dev/"
+						target="_blank"
+						className="cta__button cta__button--secondary"
+					>
 						View More Work
 					</a>
 				</div>
