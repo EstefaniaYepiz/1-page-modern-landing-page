@@ -1,0 +1,36 @@
+:root {
+	--bg: #e9dcc3;
+	--bg-soft: #f3ead9;
+	--surface: #8a7246;
+	--surface-2: #8f8472;
+
+	--text: #5f4d2d;
+	--text-dark: #3f331f;
+	--text-light: #f8f2e8;
+	--text-muted: rgba(95, 77, 45, 0.75);
+
+	--accent: #efc57f;
+	--accent-dark: #cca66a;
+	--border: rgba(95, 77, 45, 0.14);
+}
+* {
+	margin: 0;
+	padding: 0;
+	box-sizing: border-box;
+}
+
+html {
+	scroll-behavior: smooth;
+}
+
+body {
+	font-family: Arial, sans-serif;
+	background: var(--bg);
+	color: var(--text);
+	margin: 0;
+}
+
+a {
+	color: inherit;
+	text-decoration: none;
+}
